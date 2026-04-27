@@ -1,0 +1,26 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+../.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+**/.DS_Store
+
+# Env
+demo/.env
+
+# Логи
+*.log
+logs/
+
+# Spring Boot
+spring-pid
